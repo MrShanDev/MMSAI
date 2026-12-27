@@ -8,20 +8,30 @@
   <a href="README.en.md">English</a>
 </p>
 
-[![魔媒师 AI 创作工作台，点击进入官网](assets/hero.webp)](https://mmsai.cn/?utm_source=github&utm_medium=hero)
+[![魔媒师 AI 创作工作台，点击进入官网](assets/mmsai-creative-studio.webp)](https://mmsai.cn/?utm_source=github&utm_medium=hero)
 
 魔媒师 AI（MMSAI）是一款面向创作者、商家和开发者的 AI 创作平台。你可以从一张商品照做出详情页和带货视频，从一段对白做出角色、分镜和短剧，也可以在桌面端打开本地项目，让 AI 协助编程、整理文件和验证结果。
 
-[生图与视频](#visual) · [数字人与声音](#voice) · [短剧与漫剧](#story) · [12 个特色工作台](#studios) · [ADE 与编程](#ade) · [下载与资源](#resources)
+[多端选择](#platforms) · [生图与视频](#visual) · [数字人与声音](#voice) · [短剧与漫剧](#story) · [12 个特色工作台](#studios) · [ADE 与编程](#ade) · [下载与资源](#resources)
+
+<a name="platforms"></a>
+## PC 网页版、桌面客户端和移动端怎么选？
+
+| 使用方式 | 适合做什么 | 入口 |
+| --- | --- | --- |
+| **PC 网页版** | 在电脑浏览器里写脚本、对比多张生图、生成视频、编排分镜。无需安装客户端。 | [打开网页创作台](https://mmsai.cn/create?utm_source=github&utm_medium=pc_web) |
+| **Windows / macOS 桌面端** | 在 ADE 中打开本地项目，整理素材和文档，调用终端运行测试，用浏览器预览页面并查看 Git 改动。 | [下载桌面客户端](https://mmsai.cn/download?utm_source=github&utm_medium=desktop) |
+| **手机网页版 · iPhone / 鸿蒙 / Android** | 用手机发起生图、视频或口播任务，外出时查看任务进度、预览作品。 | [用手机浏览器打开](https://m.mmsai.cn/) |
+| **Android 客户端** | 经常用手机创作时，可安装 APK，从应用进入创作工具、任务列表和私有云盘。 | [获取 Android 安装包](https://mmsai.cn/download?utm_source=github&utm_medium=android) |
+
+比如为新品做一次发布，可以先在 PC 网页版挑选主视觉，再用桌面端 ADE 把素材放进本地商品页，外出时用手机查看视频生成进度。ADE 的本地项目文件保存在电脑上，跨设备使用前请先上传或传输所需素材。
 
 <a name="visual"></a>
 ## AI 生图与视频生成
 
-**从一张参考图开始。** 有实拍素材时，用图生图探索新的背景、用光和画面风格。只有想法时，先用文生图确定构图，再把最满意的一张交给视频模型。
+[![商品摄影创意示例，琥珀玻璃香水瓶、红绸与水面倒影](assets/ai-product-photography.webp)](https://mmsai.cn/create/text-to-image)
 
-| 输入参考图 | 图生图效果示例 |
-| --- | --- |
-| ![图生图输入参考](assets/image-to-image-before-demo.webp) | ![魔媒师 AI 图生图生成效果](assets/image-to-image-after-demo.webp) |
+**先把商品拍清楚。** 以香水瓶为例，先固定瓶身轮廓和瓶盖比例，再用透过玻璃的光、深色岩石和一条红绸突出材质。对比几种构图，选好静帧再设计运镜。
 
 | 工作方式 | 适合的任务 |
 | --- | --- |
@@ -31,16 +41,18 @@
 | [图生视频](https://mmsai.cn/create/image-to-video) | 从已确认的静帧开始，安排人物动作、镜头移动与环境变化。 |
 | [视频生视频](https://mmsai.cn/create/video-to-video) | 用已有片段作参考，尝试不同的画面表现。具体输入条件随模型而异。 |
 
-[![AI 商品广告视觉示例，点击制作图生视频](assets/hero-product-ad.webp)](https://mmsai.cn/create/image-to-video)
+### 从一张画面到一个运动镜头
 
-**可以这样写镜头提示词**　保持瓶身比例、标签和桌面位置不变。镜头从正面缓慢推近，一道柔光从瓶身左侧移到右侧，最后停在标签上。把价格和活动文字留到后期排版。
+[![视频镜头概念图，橙色跑车驶过落日下的沿海公路](assets/ai-video-coastal-drive.webp)](https://mmsai.cn/create/image-to-video)
+
+**试试这段图生视频提示词**
+
+> 镜头从车尾侧后方低机位跟拍，与橙色跑车保持同速。车身清晰，路面标线快速掠过，后轮带起薄薄的水雾。车辆入弯时，镜头稍稍拉远，露出左侧海岸线。全程保持行驶方向一致。
 
 <a name="voice"></a>
 ## 数字人定制、AI 口播与声音克隆
 
-| 数字人出镜 | 视频画面 |
-| --- | --- |
-| ![数字人口播形象示例](assets/presenter.webp) | ![视频创作视觉示例](assets/video.webp) |
+[![数字人形象设计示例，录音棚内的主持人与麦克风](assets/digital-human-presenter.webp)](https://mmsai.cn/create/oral)
 
 - **数字人形象定制**　从形象库选择出镜人，或上传已获授权的视频训练个人形象。完成后可在「我的数字人」里复用。
 - **口播视频**　把产品卖点、课程讲稿或门店介绍改成自然的短句，选择形象和音色，先试听关键段落，再制作完整讲解。
@@ -183,5 +195,7 @@
 | [分镜工作表 CSV](STORYBOARD.csv) | 记录景别、时长、动作、运镜、声音与连续性检查 |
 | [图文教程](https://mmsai.cn/tutorial) · [视频教程](https://mmsai.cn/video-tutorials) | 按任务学习创作流程 |
 | [更新日志](https://mmsai.cn/changelog) · [常见问题](https://mmsai.cn/faq) | 查看版本变化与使用帮助 |
+
+鲸鱼主视觉、香水静物、沿海公路与数字人肖像为本页创作的概念图，仅供构图和风格参考。
 
 本仓库提供魔媒师 AI 的产品资料和创作模板，应用源码未公开。生成前请确认模型、规格与费用。重要作品请及时下载备份，云盘保护范围和保留期限以账户页面为准。

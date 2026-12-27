@@ -2,6 +2,8 @@
 
 [进入官方下载中心](https://mmsai.cn/download?utm_source=github&utm_medium=install) · [查看版本变更](https://mmsai.cn/changelog)
 
+**不想安装？** 电脑可直接进入 [PC 网页创作台](https://mmsai.cn/create)。iPhone、鸿蒙和 Android 手机可用浏览器访问[移动网页版](https://m.mmsai.cn/)。使用 ADE 本地项目与编程工具时，请安装桌面客户端。
+
 | 设备 | 识别方式 | 选择文件 |
 | --- | --- | --- |
 | Windows x64 | 设置 → 系统 → 系统信息，查看系统类型 | 文件名含 x64 的安装程序 |
