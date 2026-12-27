@@ -1,7 +1,9 @@
 <h1 align="center">MMSAI · AI Creative Studio</h1>
 <p align="center"><strong>Image and video generation · Digital presenters · Voice cloning · Storyboards · AI coding</strong></p>
+
+[Mainland China · CNB](https://cnb.cool/MrShanDev/MMSAI/-/releases) · [International · GitHub](https://github.com/MrShanDev/MMSAI/releases)
 <p align="center">
-  <a href="https://mmsai.cn/download?utm_source=github&amp;utm_medium=english&amp;utm_campaign=desktop"><strong>Download MMSAI</strong></a> ·
+  <a href="DOWNLOAD.en.md"><strong>Download MMSAI</strong></a> ·
   <a href="https://mmsai.cn/create?utm_source=github&amp;utm_medium=english"><strong>Open the web studio</strong></a> ·
   <a href="https://mmsai.cn/video-tutorials">Video tutorials</a> ·
   <a href="https://mmsai.cn/developers">Developer API</a> ·

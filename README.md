@@ -1,7 +1,9 @@
 <h1 align="center">魔媒师 AI · MMSAI</h1>
 <p align="center"><strong>AI 生图与视频生成 · 数字人口播与声音克隆 · 短剧漫剧与分镜 · ADE 工作空间与 AI 编程</strong></p>
+
+[国内下载 · CNB](https://cnb.cool/MrShanDev/MMSAI/-/releases) · [海外下载 · GitHub](https://github.com/MrShanDev/MMSAI/releases)
 <p align="center">
-  <a href="https://mmsai.cn/download?utm_source=github&utm_medium=readme&utm_campaign=desktop"><strong>下载客户端</strong></a>　·　
+  <a href="DOWNLOAD.md"><strong>下载客户端</strong></a>　·　
   <a href="https://mmsai.cn/create?utm_source=github&utm_medium=readme"><strong>在线创作</strong></a>　·　
   <a href="https://mmsai.cn/video-tutorials?utm_source=github&utm_medium=readme">视频教程</a>　·　
   <a href="https://mmsai.cn/developers?utm_source=github&utm_medium=readme">开发者 API</a>　·　
