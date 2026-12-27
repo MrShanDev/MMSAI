@@ -201,3 +201,5 @@ Check the selected model, settings and cost before generating. Download importan
 The whale, perfume, car and presenter illustrations were created for this guide. They are concept art, not screenshots or benchmarks.
 
 This repository contains product information and creative resources. MMSAI application source code is private.
+
+[Repository license](LICENSE.md) · [Terms of Service](https://mmsai.cn/terms) · [Privacy Policy](https://mmsai.cn/privacy)

@@ -16,3 +16,5 @@ Use the official download center if your build is unavailable on GitHub. On a Gi
 Version numbers can differ by platform. Save active projects and back up important media before updating. If the operating system reports an invalid signature, stop and verify the download with official support.
 
 [First project](QUICKSTART.en.md) · [English home](README.en.md)
+
+[Repository license](LICENSE.md) · [Terms of Service](https://mmsai.cn/terms) · [Privacy Policy](https://mmsai.cn/privacy)

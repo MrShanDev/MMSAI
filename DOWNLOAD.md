@@ -16,3 +16,5 @@ GitHub 版本页中请展开 **Assets** 选择对应安装包。自动生成的 
 不同平台的版本号可能不同。更新前请保存正在编辑的项目，并备份重要作品。若系统提示签名异常，请暂停安装并通过官网核实。
 
 [常见问题](https://mmsai.cn/faq) · [返回首页](README.md)
+
+[仓库使用许可](LICENSE.md) · [用户服务协议](https://mmsai.cn/terms) · [隐私政策](https://mmsai.cn/privacy)
